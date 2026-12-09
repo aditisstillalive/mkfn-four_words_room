@@ -23,7 +23,8 @@ Pick: 7 - the room, the moment and the want all sit inside four words.
 """
 import os
 
-TEXT = 'At his leaving lunch, with him still at the table: "Who gets his chair?"'
+# Pass 2: "mid-speech" shows what had just happened; "So" gives it the said-aloud lurch.
+TEXT = 'At his leaving lunch, him still mid-speech: "So who gets his chair?"'
 LIMIT = 140
 
 
